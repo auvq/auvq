@@ -2,7 +2,7 @@
   <a href="https://auvq.github.io/portfolio"><img src="./profile/link-portfolio.svg" alt="Portfolio" height="30"></a> &nbsp;
   <a href="https://github.com/auvq/AuMenus"><img src="./profile/link-aumenus.svg" alt="AuMenus" height="30"></a> &nbsp;
   <a href="https://github.com/auvq/AuAuctions"><img src="./profile/link-auauctions.svg" alt="AuAuctions" height="30"></a> &nbsp;
-  <a href="mailto:auvqbutcooler@gmail.com"><img src="./profile/link-email.svg" alt="Email" height="30"></a>
+  <a href="https://discord.com/users/804763492753866822"><img src="./profile/link-discord.svg" alt="Discord: auvq" height="30"></a>
 </p>
 
 <p align="center">
