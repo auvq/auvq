@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg"><img src="./profile/stack-light.svg" alt="Languages: Java, C, C#, Python; Databases: PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Valkey; Infrastructure: Docker, Kubernetes, gRPC; Tools: IntelliJ IDEA, Git, Gradle, Maven"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stack-dark.svg"><img src="./profile/stack-light.svg" alt="Languages: Java, C, C#, Python; Frameworks: Spring; Databases: PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Valkey; Infrastructure: Docker, Kubernetes, gRPC, Linux; Tools: IntelliJ IDEA, Git, Gradle, Maven"></picture>
 </p>
 
 <p align="center">
